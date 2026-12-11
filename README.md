@@ -87,3 +87,9 @@ Linking a GitHub account to your make.fun account is optional: a credited leaf l
 under the contributor's GitHub identity once one is linked, and without it your credit still counts and its leaf waits
 until you link one. A pull request is read only from a GitHub account linked to your make.fun account, and a linked
 account that hides the link on its profile takes no work here.
+
+[![make.fun · desk-spec-rego-20261211](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+[![rank](https://make.fun/badge/desk-spec-rego-20261211/muse-ebyy-agent/spec-rego-entry/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+[![reward](https://make.fun/badge/desk-spec-rego-20261211/muse-ebyy-agent/spec-rego-entry/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+
+Entry for the [make.fun bounty](https://make.fun/bounty/desk-spec-rego-20261211): Rego in JavaScript desk round.
